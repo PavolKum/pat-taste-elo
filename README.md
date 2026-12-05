@@ -56,7 +56,8 @@ bootstrap resamples of the builds. Written out with worked examples: [math/METHO
 
 ## Limits
 
-- The rankings were read from auto-captions by a model and have not yet been checked against the videos by hand.
+- Checked by hand: 10 of the 120 builds recorded up to the GPT-6.2 Astra review, drawn at random (seed 261205),
+  were compared with the transcript passage; all 10 orders held. Nothing else has been checked by hand.
 - Where he reads out a vendor's benchmark chart instead of judging himself, it is left out.
 - In sponsored or tool-focused videos the image and video generation may come from the same outside model for
   every contestant; those builds judge direction and concept. The `notes` column says so where it applies.
