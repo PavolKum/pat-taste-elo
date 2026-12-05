@@ -42,7 +42,8 @@ An Elo-style rating of AI models, pooled from Pat Simmons's side-by-side builds 
 ## What stands out
 
 - **Two models are clear of the field:** Fable 5.2 came out ahead in 43 of 48 pairings, Opus 5.5 in 88 of 112.
-- **Newer is not always higher:** GPT-6.2 Astra sits just below GPT-6 Astra, within the noise so far.
+- **Gemini 4 climbs about 300 points a release:** Argon 1150 (October), Carbon 1472, Neon 1751 (late November).
+  Neon rests on four builds from one video.
 
 ## Details
 
