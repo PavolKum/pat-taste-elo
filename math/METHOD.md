@@ -1,5 +1,7 @@
 # Method
 
+Also: [what is in the data and its limits](../data/README.md) · [rerun it or add a video](../pipeline/README.md)
+
 How `fit.py` turns the rankings in `data/` into ratings. Each step has a small example that can be done by hand;
 `test_fit.py` checks that the code gives the same numbers.
 

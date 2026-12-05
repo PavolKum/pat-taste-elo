@@ -262,19 +262,27 @@ def headline(rows, videos, builds, window, wbuilds, all_rows):
         clear = not marks[i] and not (i + 1 < len(rows) and marks[i + 1])
         bold = "**" if clear else ""
         lines.append("| %d | %s%s%s | %s%d%s |" % (i + 1, bold, r["model"], bold, bold, r["elo"], bold))
-    lines += ["", "</details>", "", "<sub>The order is the best guess. Bars in the chart are 90%% ranges: where two bars overlap, one more "
-              "video could flip the order; those in gold are clear of their neighbours. "
-              "[Full table](data/ratings-current.csv) · [All generations](data/ratings-all-generations.csv), "
-              "%d models back to GPT-5.5</sub>" % len(all_rows),
+    lines += ["", "</details>", "", "<sub>Dot = rating, bar = 90% range. Where bars overlap, the order is a best guess; "
+              "bold places are clear of their neighbours.</sub>",
               "", HEAD_END]
     return "\n".join(lines)
 
 
+LABS = [("Anthropic", "#D97757", ("Fable", "Opus", "Sonnet", "Haiku")), ("OpenAI", "#19A37F", ("GPT",)),
+        ("Google", "#4C8DF6", ("Gemini",)), ("Other", "#8B949E", ())]
+
+
+def lab_of(model):
+    for name, colour, prefixes in LABS:
+        if model.startswith(prefixes) or not prefixes:
+            return name, colour
+
+
 def chart_svg(rows):
-    """Dot and 90% range per model, best at the top. Mid-tone colours so it reads on light and dark pages."""
+    """Dot and 90% range per model, best at the top, coloured by lab. Mid-tones, so it reads on light and dark."""
     lo = min(r["low"] for r in rows) // 100 * 100
     hi = -(-max(r["high"] for r in rows) // 100) * 100
-    left, right, top, step, width = 210, 70, 34, 30, 820
+    left, right, top, step, width = 210, 70, 58, 30, 820
     height = top + step * len(rows) + 14
 
     def x(v):
@@ -282,6 +290,12 @@ def chart_svg(rows):
 
     out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" '
            'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">' % (width, height, width, height)]
+    lx = left
+    for name, colour, _ in LABS:
+        if any(lab_of(r["model"])[0] == name for r in rows):
+            out.append('<circle cx="%d" cy="14" r="6" fill="%s"/>' % (lx, colour))
+            out.append('<text x="%d" y="19" font-size="13" fill="#8b949e">%s</text>' % (lx + 12, name))
+            lx += 34 + 8 * len(name)
     for v in range(lo, hi + 1, 200):
         out.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="#8b949e" stroke-opacity="0.25"/>' % (
             x(v), top - 6, x(v), height - 10))
@@ -290,13 +304,13 @@ def chart_svg(rows):
     solo = {r["model"] for g in tie_groups(rows) if len(g) == 1 for r in g}
     for i, r in enumerate(rows):
         y = top + step * i + step / 2
-        colour = "#E0A21B" if r["model"] in solo else "#6E8FB5"
+        colour = lab_of(r["model"])[1]
         weight = "700" if r["model"] in solo else "400"
-        out.append('<text x="%d" y="%.1f" font-size="15" font-weight="%s" fill="#8b949e" text-anchor="end">%d&#160;&#160;%s</text>'
-                   % (left - 16, y + 5, weight, i + 1, r["model"]))
-        out.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="3" '
-                   'stroke-opacity="0.45" stroke-linecap="round"/>' % (x(r["low"]), y, x(r["high"]), y, colour))
-        out.append('<circle cx="%.1f" cy="%.1f" r="6.5" fill="%s"/>' % (x(r["elo"]), y, colour))
+        out.append('<text x="%d" y="%.1f" font-size="15" font-weight="%s" fill="#8b949e" '
+                   'text-anchor="end">%d&#160;&#160;%s</text>' % (left - 16, y + 5, weight, i + 1, r["model"]))
+        out.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="4" '
+                   'stroke-opacity="0.4" stroke-linecap="round"/>' % (x(r["low"]), y, x(r["high"]), y, colour))
+        out.append('<circle cx="%.1f" cy="%.1f" r="7" fill="%s"/>' % (x(r["elo"]), y, colour))
         out.append('<text x="%.1f" y="%.1f" font-size="13" font-weight="%s" fill="%s">%d</text>' % (
             x(r["high"]) + 10, y + 4.5, weight, colour, r["elo"]))
     out.append("</svg>")
