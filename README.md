@@ -4,21 +4,23 @@ An Elo-style rating of AI models, pooled from Pat Simmons's side-by-side builds 
 
 <!-- headline:start (written by math/fit.py) -->
 
-- **1** Fable 5.2: 2036 (90% range 1900 to 2175), 9 builds
-- **2** Opus 5.5: 1885 (90% range 1790 to 1991), 30 builds
-- **3-6 (tie)** GPT-6.2 Astra: 1606 (90% range 1371 to 1781), 3 builds
-- **3-6 (tie)** Fable 5.1: 1605 (90% range 1527 to 1679), 37 builds
-- **3-6 (tie)** Sonnet 5.5: 1601 (90% range 1517 to 1683), 3 builds
-- **3-6 (tie)** GPT-6 Astra: 1581 (90% range 1513 to 1634), 40 builds
-- **7-8 (tie)** DeepSeek V4.1 Flash: 1433 (90% range 1352 to 1522), 3 builds
-- **7-8 (tie)** Gemini 4 Carbon: 1424 (90% range 1287 to 1556), 3 builds
-- **9-12 (tie)** Grok 4.7: 1236 (90% range 1142 to 1348), 3 builds
-- **9-12 (tie)** Muse Wonder: 1216 (90% range 1131 to 1339), 4 builds
-- **9-12 (tie)** Kimi K3.1: 1213 (90% range 1107 to 1341), 3 builds
-- **9-12 (tie)** Gemini 4 Argon: 1163 (90% range 1078 to 1264), 7 builds
+- **1** Fable 5.2: 2009 (90% range 1894 to 2162), 18 builds
+- **2** Opus 5.5: 1847 (90% range 1764 to 1944), 40 builds
+- **3-4 (tie)** Gemini 4 Neon: 1751 (90% range 1529 to 1936), 4 builds
+- **3-4 (tie)** Sonnet 5.5: 1655 (90% range 1499 to 1797), 9 builds
+- **5-7 (tie)** Fable 5.1: 1589 (90% range 1505 to 1666), 37 builds
+- **5-7 (tie)** GPT-6 Astra: 1563 (90% range 1491 to 1621), 40 builds
+- **5-7 (tie)** GPT-6.2 Astra: 1508 (90% range 1294 to 1678), 6 builds
+- **8-10 (tie)** Gemini 4 Carbon: 1472 (90% range 1314 to 1600), 6 builds
+- **8-10 (tie)** DeepSeek V4.1 Flash: 1424 (90% range 1341 to 1516), 3 builds
+- **8-10 (tie)** GPT-6.2 Sol: 1391 (90% range 1261 to 1524), 4 builds
+- **11-14 (tie)** Grok 4.7: 1227 (90% range 1126 to 1347), 3 builds
+- **11-14 (tie)** Kimi K3.1: 1206 (90% range 1099 to 1341), 3 builds
+- **11-14 (tie)** Muse Wonder: 1206 (90% range 1113 to 1343), 4 builds
+- **11-14 (tie)** Gemini 4 Argon: 1150 (90% range 1057 to 1257), 7 builds
 
-Current models: 14 videos, 46 builds, from the Fable 5.1 review to the newest video. All generations: 26 videos, 120 builds, 24 models.
-Newest video included: [GPT-6.2 Astra Is FINALLY Here (No-Hype FULL Review & Testing)](https://www.youtube.com/watch?v=zx50yr1weXk), published 2026-11-18.
+Current models: 17 videos, 59 builds, from the Fable 5.1 review to the newest video. All generations: 29 videos, 133 builds, 26 models.
+Newest video included: [I Made Fable 5.2, Opus 5.5 & Sonnet 5.5 Launch the Same Product (RAW RESULTS)](https://www.youtube.com/watch?v=k4BYMjsMGHk), published 2026-12-01.
 
 <!-- headline:end -->
 
@@ -60,7 +62,9 @@ bootstrap resamples of the builds. Written out with worked examples: [math/METHO
   were compared with the transcript passage; all 10 orders held. Nothing else has been checked by hand.
 - Where he reads out a vendor's benchmark chart instead of judging himself, it is left out.
 - In sponsored or tool-focused videos the image and video generation may come from the same outside model for
-  every contestant; those builds judge direction and concept. The `notes` column says so where it applies.
+  every contestant; those builds judge direction and concept. [data/video-notes.csv](data/video-notes.csv) says
+  so where it applies.
+- Not every build is visual: a few judge writing or office work.
 - Corrections are welcome: every build has the evidence quote it was based on in
   [data/builds.csv](data/builds.csv).
 
