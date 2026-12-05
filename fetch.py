@@ -1,6 +1,6 @@
 """Paced transcript download for the taste-Elo study of one creator's side-by-side model reviews.
 
-Reads selected.txt (one YouTube video id per line) and videos.tsv (id, duration, views, title from yt-dlp),
+Reads selected.txt (one YouTube video id per line) and videos.tsv (order, id, url, builds, title),
 and writes transcripts/<order>_<video_id>.md, newest video first (order 01 = newest). Videos already present
 are skipped.
 
@@ -52,8 +52,8 @@ def main():
     titles = {}
     for line in (HERE / "videos.tsv").read_text(encoding="utf-8-sig").splitlines():
         parts = line.split("\t")
-        if len(parts) >= 4:
-            titles[parts[0]] = parts[3]
+        if len(parts) >= 5:
+            titles[parts[1]] = parts[4]
     ids = [x.strip() for x in (HERE / "selected.txt").read_text(encoding="utf-8").splitlines() if x.strip()]
     OUT.mkdir(exist_ok=True)
     api = YouTubeTranscriptApi()
