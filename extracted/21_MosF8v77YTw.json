@@ -1,0 +1,98 @@
+{
+  "video_id": "MosF8v77YTw",
+  "title": "Claude Sonnet 5: No Hype Full Breakdown & Testing",
+  "contestants": ["Sonnet 5", "Sonnet 4.6", "Opus 4.8"],
+  "setup": "Blind side-by-side comparison via his Simmons Bench tool, one-shot builds, models revealed after grading. Run through a skill spawning parallel builds; costs shown per build.",
+  "builds": [
+    {
+      "name": "Freelance designer portfolio site",
+      "task": "Build an award-winning landing site for a freelance graphic designer.",
+      "judged_on": "design taste",
+      "ranking": [["Sonnet 5", "Opus 4.8", "Sonnet 4.6"]],
+      "scores": {},
+      "evidence": "\"very very similar\"; \"for $0.25 cheaper for basically the exact same output, I would lean Sonnet 5\"; \"the difference was definitely negligible\"",
+      "confidence": "low",
+      "name_uncertain": false,
+      "notes": "He found the bland one weaker but then said he almost preferred it; mapping unclear. Cost: Opus $1.05, Sonnet 5 $0.67, Sonnet 4.6 more than Sonnet 5."
+    },
+    {
+      "name": "Nebula galaxy scene",
+      "task": "Self-contained HTML 3D spiral galaxy of glowing particles with controls.",
+      "judged_on": "whether it works, interactivity, look",
+      "ranking": [["Opus 4.8", "Sonnet 5"], ["Sonnet 4.6"]],
+      "scores": {},
+      "evidence": "\"it doesn't even view\"; \"completely broken from 4.6\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Sonnet 4.6 output broken; he said the task was not discriminating. Cost: Sonnet 5 about $0.41 (said odd), Opus $0.86."
+    },
+    {
+      "name": "Racing game",
+      "task": "Fun, great-looking single-file HTML race game with a sense of speed.",
+      "judged_on": "whether it works, visuals",
+      "ranking": [["Opus 4.8"], ["Sonnet 5", "Sonnet 4.6"]],
+      "scores": {},
+      "evidence": "\"Opus 4.8 the only one that could actually build that out for us.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Sonnet 5 and Sonnet 4.6 both completely broken."
+    },
+    {
+      "name": "Endless low-poly terrain flyover",
+      "task": "Procedurally generated endless low-poly terrain with forward-flying camera.",
+      "judged_on": "whether it works, realism",
+      "ranking": [["Opus 4.8"], ["Sonnet 4.6"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"Jesus. All right, well that doesn't work. How about this one? Okay, this one's better.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Order inferred from viewing order and reveal (Sonnet 5 broken, Opus better, Sonnet 4.6 less realistic). Cost: Sonnet 5 $0.82, Opus $1.10, Sonnet 4.6 $0.94."
+    },
+    {
+      "name": "Sales QBR slide deck",
+      "task": "Turn raw notes into a persuasive 10-slide quarterly business review deck.",
+      "judged_on": "design, charts, readability",
+      "ranking": [["Sonnet 5"], ["Opus 4.8"]],
+      "scores": {},
+      "evidence": "\"this had way more charts... I would prefer Sonnet 5 over that\"; \"deck design, Sonnet 5 definitely seemed better than Opus\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Sonnet 4.6 position not clearly stated. Cost: Sonnet 5 $0.69, Sonnet 4.6 $0.57, Opus $0.95."
+    },
+    {
+      "name": "Essay ending",
+      "task": "Help close and land his long essay on human impatience driving technology.",
+      "judged_on": "writing quality, AI tells",
+      "ranking": [["Opus 4.8"], ["Sonnet 4.6"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"Sonnet 5. Okay, that was my least favorite\"; \"Opus 4-8, better writer.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "He did not fully read them. Cost: Opus $0.81, Sonnet 5 $0.97, Sonnet 4.6 $0.48."
+    },
+    {
+      "name": "LinkedIn post about Sonnet 5 release",
+      "task": "Write a LinkedIn post about Sonnet 5's own release.",
+      "judged_on": "writing quality, AI tells (contrast framing, m-dashes)",
+      "ranking": [["Sonnet 4.6"], ["Opus 4.8"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"Sonnet 4 6. Wow. Opus 4 8, that middle one, and then Sonnet 5, which probably the worst one.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "He calls writing very subjective."
+    },
+    {
+      "name": "YouTube hook and outline",
+      "task": "From his transcripts, write a video hook and section outline about the Sonnet 5 release.",
+      "judged_on": "sounds like him, concision, accuracy",
+      "ranking": [["Sonnet 5"], ["Opus 4.8"], ["Sonnet 4.6"]],
+      "scores": {},
+      "evidence": "\"that was the most concise. So I'm just going to give it to that... it's Sonnet 5. Finally we've got Sonnet 5 doing proper writing.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Sonnet 5 best is stated; Opus over Sonnet 4.6 inferred (Sonnet 4.6 hook too long, essay-like)."
+    }
+  ],
+  "overall_verdict": "Opus 4.8 clearly better for coding; landing page design about equal; Sonnet 5 better than Opus on deck design, maybe slightly on writing; Sonnet 5 at about half the cost.",
+  "problems": "Auto-captions garble the blind reveals, so model-to-output mapping is shaky in portfolio, Excalidraw (omitted, all weak and unranked), QBR and terrain builds."
+}

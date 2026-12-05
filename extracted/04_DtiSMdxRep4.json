@@ -1,0 +1,43 @@
+{
+  "video_id": "DtiSMdxRep4",
+  "title": "Kimi K3.1: No Hype Full Review & Testing (Best Open Weight Model?)",
+  "contestants": ["Kimi K3.1", "Opus 5.5", "Fable 5.1", "GPT-6 Astra", "DeepSeek V4.1 Flash"],
+  "setup": "Blind ranking of 5 anonymous columns per build, revealed afterwards. Same prompt per model, some runs with a skill and a /goal prompt; costs quoted at API-equivalent pricing.",
+  "builds": [
+    {
+      "name": "Club Nine billiards game",
+      "task": "Build a first-person 3D billiards web game with Three.js and Rapier, with collisions, pockets, aiming, charge shots and replay.",
+      "judged_on": "Realism of environment and balls, physics, controls, pockets, sound.",
+      "ranking": [["Fable 5.1"], ["Opus 5.5"], ["DeepSeek V4.1 Flash"], ["GPT-6 Astra"], ["Kimi K3.1"]],
+      "scores": {},
+      "evidence": "\"Number four is GBC6 Astra... Number three, Deep Seek... number two, which is Opus 5.5. And then Fable was first.\" Kimi K3.1 revealed as number five.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Kimi K3.1 $3.46, 63 min; GPT-6 Astra $15.58, 68 min; DeepSeek $1, 82 min; Opus $3.17; Fable 5.1 $26, 82 min. Kimi output looked far from Moonshot's showcase.  Creator notes none of the models crushed it."
+    },
+    {
+      "name": "Morpho water website clone",
+      "task": "Clone morphowater.com pixel for pixel, including 3D can, globe and scroll transitions.",
+      "judged_on": "Fidelity to the reference site, 3D quality, scroll effects, attention to detail.",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"], ["DeepSeek V4.1 Flash"], ["Kimi K3.1"]],
+      "scores": {},
+      "evidence": "\"Column D in last. Column A was definitely number one.\" Reveal: Kimi worst, four is DeepSeek, three Astra, then Fable, \"Opus 5.5 just continues to crush it.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Kimi K3.1 $17.69, 177 min, 78M input tokens; DeepSeek $1, 180 min; Astra $118, 95 min; Fable 5.1 $57, 68 min; Opus $84, 297 min. Kimi had no 3D, missed the globe and text highlight. Creator says Opus is about 17 for 17 in his build competitions."
+    },
+    {
+      "name": "Kimi K3.1 launch video clone",
+      "task": "Rebuild the Kimi K3.1 Pro launch video shot for shot, making every asset and sound.",
+      "judged_on": "Closeness to the original video, motion, animation, typeface, sound.",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"], ["DeepSeek V4.1 Flash"], ["Kimi K3.1"]],
+      "scores": {},
+      "evidence": "\"Came in last across the board.\" \"This surely is DeepSeek... Fable 51... Astra... Opus 55, yet again, the goat.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Reveal narration is garbled (Astra mentioned twice, a second Opus cost line); Opus first, Kimi last and DeepSeek above Kimi are clear, middle order inferred. Kimi $14, 147 min; DeepSeek $1.43, 53 min; Fable 5.1 $592, 216 min; Opus 5.5 about $160 or $97 (unclear)."
+    }
+  ],
+  "overall_verdict": "Kimi K3.1 finished last in all three of his builds, behind even DeepSeek V4.1 Flash; Opus 5.5 was best in website and video, and he calls Kimi K3.1 likely bench-maxed.",
+  "problems": "Auto captions mangle names (Kimmy, Deep Seek, GBC6) and the video-build reveal and cost lines are garbled. Opus is described as Opus 55; assumed Opus 5.5."
+}

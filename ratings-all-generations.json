@@ -1,0 +1,2102 @@
+{
+ "rows": [
+  {
+   "model": "Fable 5.2",
+   "elo": 2117,
+   "low": 1970,
+   "high": 2266,
+   "builds": 9,
+   "pair_wins": 28,
+   "pair_ties": 0,
+   "pair_losses": 2
+  },
+  {
+   "model": "Opus 5.5",
+   "elo": 1968,
+   "low": 1868,
+   "high": 2089,
+   "builds": 30,
+   "pair_wins": 77,
+   "pair_ties": 0,
+   "pair_losses": 15
+  },
+  {
+   "model": "Grok Bot",
+   "elo": 1724,
+   "low": 1626,
+   "high": 1808,
+   "builds": 3,
+   "pair_wins": 6,
+   "pair_ties": 0,
+   "pair_losses": 0
+  },
+  {
+   "model": "Opus 5",
+   "elo": 1702,
+   "low": 1516,
+   "high": 1934,
+   "builds": 8,
+   "pair_wins": 12,
+   "pair_ties": 0,
+   "pair_losses": 4
+  },
+  {
+   "model": "Fable 5.1",
+   "elo": 1694,
+   "low": 1602,
+   "high": 1781,
+   "builds": 37,
+   "pair_wins": 56,
+   "pair_ties": 0,
+   "pair_losses": 41
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "elo": 1673,
+   "low": 1419,
+   "high": 1864,
+   "builds": 3,
+   "pair_wins": 3,
+   "pair_ties": 0,
+   "pair_losses": 6
+  },
+  {
+   "model": "GPT-6 Astra",
+   "elo": 1670,
+   "low": 1583,
+   "high": 1745,
+   "builds": 40,
+   "pair_wins": 46,
+   "pair_ties": 0,
+   "pair_losses": 63
+  },
+  {
+   "model": "Sonnet 5.5",
+   "elo": 1665,
+   "low": 1558,
+   "high": 1750,
+   "builds": 3,
+   "pair_wins": 7,
+   "pair_ties": 0,
+   "pair_losses": 5
+  },
+  {
+   "model": "Fable 5",
+   "elo": 1538,
+   "low": 1440,
+   "high": 1635,
+   "builds": 33,
+   "pair_wins": 37,
+   "pair_ties": 4,
+   "pair_losses": 29
+  },
+  {
+   "model": "GPT-5.6 Sol",
+   "elo": 1525,
+   "low": 1442,
+   "high": 1610,
+   "builds": 33,
+   "pair_wins": 45,
+   "pair_ties": 7,
+   "pair_losses": 32
+  },
+  {
+   "model": "Qwen 3.7",
+   "elo": 1516,
+   "low": 1493,
+   "high": 1560,
+   "builds": 1,
+   "pair_wins": 3,
+   "pair_ties": 0,
+   "pair_losses": 1
+  },
+  {
+   "model": "DeepSeek V4.1 Flash",
+   "elo": 1492,
+   "low": 1409,
+   "high": 1578,
+   "builds": 3,
+   "pair_wins": 4,
+   "pair_ties": 0,
+   "pair_losses": 8
+  },
+  {
+   "model": "Kimi K3",
+   "elo": 1490,
+   "low": 1376,
+   "high": 1617,
+   "builds": 21,
+   "pair_wins": 22,
+   "pair_ties": 1,
+   "pair_losses": 25
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "elo": 1482,
+   "low": 1339,
+   "high": 1615,
+   "builds": 3,
+   "pair_wins": 1,
+   "pair_ties": 0,
+   "pair_losses": 8
+  },
+  {
+   "model": "Opus 4.7",
+   "elo": 1448,
+   "low": 1245,
+   "high": 1666,
+   "builds": 9,
+   "pair_wins": 5,
+   "pair_ties": 1,
+   "pair_losses": 4
+  },
+  {
+   "model": "GPT-5.5",
+   "elo": 1389,
+   "low": 1247,
+   "high": 1509,
+   "builds": 21,
+   "pair_wins": 19,
+   "pair_ties": 4,
+   "pair_losses": 24
+  },
+  {
+   "model": "Dots",
+   "elo": 1388,
+   "low": 1300,
+   "high": 1493,
+   "builds": 3,
+   "pair_wins": 1,
+   "pair_ties": 1,
+   "pair_losses": 4
+  },
+  {
+   "model": "GLM 5.2",
+   "elo": 1380,
+   "low": 1260,
+   "high": 1501,
+   "builds": 22,
+   "pair_wins": 21,
+   "pair_ties": 0,
+   "pair_losses": 15
+  },
+  {
+   "model": "Muse",
+   "elo": 1366,
+   "low": 1268,
+   "high": 1493,
+   "builds": 3,
+   "pair_wins": 1,
+   "pair_ties": 1,
+   "pair_losses": 4
+  },
+  {
+   "model": "Kimi K2.7",
+   "elo": 1362,
+   "low": 1240,
+   "high": 1475,
+   "builds": 9,
+   "pair_wins": 10,
+   "pair_ties": 4,
+   "pair_losses": 17
+  },
+  {
+   "model": "Opus 4.8",
+   "elo": 1329,
+   "low": 1251,
+   "high": 1395,
+   "builds": 51,
+   "pair_wins": 37,
+   "pair_ties": 12,
+   "pair_losses": 62
+  },
+  {
+   "model": "Grok 4.7",
+   "elo": 1297,
+   "low": 1204,
+   "high": 1401,
+   "builds": 3,
+   "pair_wins": 0,
+   "pair_ties": 0,
+   "pair_losses": 6
+  },
+  {
+   "model": "Muse Wonder",
+   "elo": 1280,
+   "low": 1192,
+   "high": 1392,
+   "builds": 4,
+   "pair_wins": 0,
+   "pair_ties": 0,
+   "pair_losses": 12
+  },
+  {
+   "model": "Kimi K3.1",
+   "elo": 1268,
+   "low": 1163,
+   "high": 1387,
+   "builds": 3,
+   "pair_wins": 0,
+   "pair_ties": 0,
+   "pair_losses": 12
+  },
+  {
+   "model": "Sonnet 4.6",
+   "elo": 1260,
+   "low": 1116,
+   "high": 1406,
+   "builds": 7,
+   "pair_wins": 4,
+   "pair_ties": 3,
+   "pair_losses": 7
+  },
+  {
+   "model": "Sonnet 5",
+   "elo": 1247,
+   "low": 1079,
+   "high": 1381,
+   "builds": 11,
+   "pair_wins": 4,
+   "pair_ties": 4,
+   "pair_losses": 19
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "elo": 1231,
+   "low": 1146,
+   "high": 1330,
+   "builds": 7,
+   "pair_wins": 0,
+   "pair_ties": 0,
+   "pair_losses": 24
+  }
+ ],
+ "builds_used": 120,
+ "skipped": [],
+ "builds": [
+  {
+   "label": "01_zx50yr1weXk / Zero University website clone",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "GPT-6.2 Astra"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Opus 5.5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "01_zx50yr1weXk / Backyard baseball game",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "GPT-6.2 Astra"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "01_zx50yr1weXk / Mid-century modern walkable 3D house",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6.2 Astra"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "02_0JC1Mjsifz0 / Argumea website clone",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Gemini 4 Carbon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "02_0JC1Mjsifz0 / Motion launch film",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.2"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Gemini 4 Carbon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "02_0JC1Mjsifz0 / 1940s dogfight flight game",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Gemini 4 Carbon"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "03_SGrwwslkNTo / Central Park history film + interactive 3D park",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "03_SGrwwslkNTo / Shopify Winter 2026 Renaissance edition clone",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "03_SGrwwslkNTo / Tesla Flying Roadster in Blender + drive mode",
+   "tiers": [
+    [
+     "Fable 5.2"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "04_DtiSMdxRep4 / Club Nine billiards game",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "DeepSeek V4.1 Flash"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Kimi K3.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "04_DtiSMdxRep4 / Morpho water website clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "DeepSeek V4.1 Flash"
+    ],
+    [
+     "Kimi K3.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "04_DtiSMdxRep4 / Kimi K3.1 launch video clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "DeepSeek V4.1 Flash"
+    ],
+    [
+     "Kimi K3.1"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "05_Rifw9OpXtjo / Photoreal 3D cold brew bottle",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "05_Rifw9OpXtjo / Clanker Coffee launch video",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "05_Rifw9OpXtjo / Rocket League style car soccer game",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "05_Rifw9OpXtjo / Orizon website clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Gemini 4 Argon"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "06_rTeEoi3FTAo / Heron AI website clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Muse Wonder"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "06_rTeEoi3FTAo / Clanker Coffee ad campaign",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Muse Wonder"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "06_rTeEoi3FTAo / iPhone coffee app (SwiftUI)",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Muse Wonder"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "06_rTeEoi3FTAo / Starship launch and catch 3D",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Muse Wonder"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "07_fbm5LevEJyI / Montreal trip booking",
+   "tiers": [
+    [
+     "Grok Bot"
+    ],
+    [
+     "Muse"
+    ],
+    [
+     "Dots"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "07_fbm5LevEJyI / YouTube production pipeline",
+   "tiers": [
+    [
+     "Grok Bot"
+    ],
+    [
+     "Muse",
+     "Dots"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "07_fbm5LevEJyI / Clinker Coffee store operations",
+   "tiers": [
+    [
+     "Grok Bot"
+    ],
+    [
+     "Dots"
+    ],
+    [
+     "Muse"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "08__31NJMPBby0 / Sonnet 5.5 launch video",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Sonnet 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "08__31NJMPBby0 / Butter.video pixel clone with 3D",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Sonnet 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "08__31NJMPBby0 / Backrooms horror game",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Sonnet 5.5"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "09_VxzdNX6mNSQ / Moby Dick risograph storybook",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "09_VxzdNX6mNSQ / Opus 5.5 launch video and press-release site",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "09_VxzdNX6mNSQ / Tony Hawk's Pro Skater clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "10_R_e2ebz4Dgo / Award-winning site pixel clone",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "10_R_e2ebz4Dgo / Yerba mate brand site clone (3D can)",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "10_R_e2ebz4Dgo / Roller Coaster Tycoon 2 clone",
+   "tiers": [
+    [
+     "Opus 5.5"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "10_R_e2ebz4Dgo / Adidas shoe 3D product page",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Opus 5.5"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "11_x48xbDO6fKo / Awwwards site clone",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Grok 4.7"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "11_x48xbDO6fKo / 3D mechanical keyboard product page",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Grok 4.7"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "11_x48xbDO6fKo / Mario Kart Rainbow Road clone",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Grok 4.7"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "12_HCs-9uu5eUw / 3D iPod app",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "12_HCs-9uu5eUw / D-Day 3D reconstruction",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "12_HCs-9uu5eUw / Call of Duty Nuke Town FPS",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "13_ZTY7kUhNU3s / 3D kart racing game",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "13_ZTY7kUhNU3s / Theo Jansen Strandbeest simulator",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "13_ZTY7kUhNU3s / Scroll-driven 3D dive watch product page",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "13_ZTY7kUhNU3s / Awwwards site pixel clone",
+   "tiers": [
+    [
+     "GPT-6 Astra"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "14_SgqdiS3H1Vg / 3D experience",
+   "tiers": [
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "14_SgqdiS3H1Vg / Browser game",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Fable 5.1"
+    ],
+    [
+     "Opus 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "14_SgqdiS3H1Vg / Brand revival (J. Crew deck)",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Fable 5.1"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "15_z_7J_iKuSzU / Web design ceiling",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5",
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "15_z_7J_iKuSzU / Real-time 3D experience",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "15_z_7J_iKuSzU / Playable browser game",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "15_z_7J_iKuSzU / Motion graphics piece",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "15_z_7J_iKuSzU / SpaceX investment committee deck",
+   "tiers": [
+    [
+     "Opus 5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "16_HSojUehoYKA / Whirlpool ocean scene",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "16_HSojUehoYKA / IMAX camera scrollytelling site",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "16_HSojUehoYKA / Cyclops cave game",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Fable 5",
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "16_HSojUehoYKA / Award-winning landing page",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "16_HSojUehoYKA / RadioShack brand revival deck",
+   "tiers": [
+    [
+     "Fable 5",
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / IMAX camera scroll site",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / Odyssey stormy sea (WebGPU/TSL)",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / Archery game (Trial of the Bow)",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / Research report: data centers and environment (blind)",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / Design showcase website (blind)",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "17_5QQXbeYwIwU / Brand identity system for Meridian Co (blind)",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / 3D command center gadget",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "Opus 4.8",
+     "GPT-5.6 Sol",
+     "Kimi K2.7"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Weather app with own forecast model",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / MP3 to MIDI converter",
+   "tiers": [
+    [
+     "Opus 4.8",
+     "GPT-5.6 Sol",
+     "Kimi K2.7"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / 2D fighting game",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K2.7"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Luxury watch landing page with 3D",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8",
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Counter-Strike 2 clone",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Isaacson-style biography intro",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "Kimi K2.7"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Motion graphic explainer of Kimi K3",
+   "tiers": [
+    [
+     "Kimi K3"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Kimi K2.7"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Workshop landing page copy and redesign",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K2.7"
+    ],
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Kimi K3"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "18_lPP6iBRuzgA / Tarantino trailer shot list",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Kimi K3"
+    ],
+    [
+     "Kimi K2.7"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "19_1njjOIiA8Kc / Shots.so clone",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "19_1njjOIiA8Kc / Mischief-style drop site",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "19_1njjOIiA8Kc / NYC learning platform, first shot",
+   "tiers": [
+    [
+     "GPT-5.6 Sol",
+     "Fable 5"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "19_1njjOIiA8Kc / NYC learning platform, after feedback (3D)",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Rubik's Cube solver",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8",
+     "GPT-5.5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Monica's apartment in 3D",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8",
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Milky Way learning map",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Counter-Strike 2 style FPS",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Cinema knowledge graph",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Interactive graphic novel",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Text adventure dungeon",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8",
+     "GPT-5.5"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / YouTube intro in creator's voice",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / PowerPoint on the GPT-5.6 launch",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Fable 5"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "20_rdqgMNjvhMY / Spirit Airlines rebrand",
+   "tiers": [
+    [
+     "GPT-5.6 Sol"
+    ],
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Fable 5"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "21_MosF8v77YTw / Freelance designer portfolio site",
+   "tiers": [
+    [
+     "Sonnet 5",
+     "Opus 4.8",
+     "Sonnet 4.6"
+    ]
+   ],
+   "confidence": "low"
+  },
+  {
+   "label": "21_MosF8v77YTw / Nebula galaxy scene",
+   "tiers": [
+    [
+     "Opus 4.8",
+     "Sonnet 5"
+    ],
+    [
+     "Sonnet 4.6"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "21_MosF8v77YTw / Racing game",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Sonnet 5",
+     "Sonnet 4.6"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "21_MosF8v77YTw / Endless low-poly terrain flyover",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Sonnet 4.6"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "21_MosF8v77YTw / Sales QBR slide deck",
+   "tiers": [
+    [
+     "Sonnet 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "21_MosF8v77YTw / Essay ending",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Sonnet 4.6"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "21_MosF8v77YTw / LinkedIn post about Sonnet 5 release",
+   "tiers": [
+    [
+     "Sonnet 4.6"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Sonnet 5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "21_MosF8v77YTw / YouTube hook and outline",
+   "tiers": [
+    [
+     "Sonnet 5"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Sonnet 4.6"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Fake desktop OS (field)",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Kimi K2.7"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Playable Breakout (field)",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Qwen 3.7"
+    ],
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Kimi K2.7"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Knowledge work: AI model decision deck",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Knowledge work: make vs buy fulfillment model",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Knowledge work: Model 3 pricing strategies",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Knowledge work: sales QBR deck",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Knowledge work: survey + analytics report",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "22_JbW6a71DsDw / E-commerce site (Slowburn)",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Excalidraw clone",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Minecraft clone",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / 2D physics sandbox",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Award-winning portfolio site",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "GLM 5.2"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "22_JbW6a71DsDw / Animated solar system",
+   "tiers": [
+    [
+     "GLM 5.2"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "23_TzJCly4YgDQ / Slow Burn e-commerce store",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "23_TzJCly4YgDQ / 3D art history museum",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "23_TzJCly4YgDQ / Age of Empires clone",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "24_B9fFEucPNnA / Presentation design",
+   "tiers": [
+    [
+     "Fable 5"
+    ],
+    [
+     "Opus 4.8"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "25_C7nSfD8DHAI / NYC flight simulator",
+   "tiers": [
+    [
+     "Opus 4.8"
+    ],
+    [
+     "Opus 4.7",
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Landing page with design direction",
+   "tiers": [
+    [
+     "Opus 4.7"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "medium"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Landing page, no design direction",
+   "tiers": [
+    [
+     "Opus 4.7"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Email client",
+   "tiers": [
+    [
+     "Opus 4.7"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / E-commerce dashboard",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Opus 4.7"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / 3D animal cell",
+   "tiers": [
+    [
+     "Opus 4.7"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Asteroids arcade game",
+   "tiers": [
+    [
+     "Opus 4.7"
+    ],
+    [
+     "GPT-5.5"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Marketing performance deck",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Opus 4.7"
+    ]
+   ],
+   "confidence": "high"
+  },
+  {
+   "label": "26_1ZHxkiSZneA / Finance board pack",
+   "tiers": [
+    [
+     "GPT-5.5"
+    ],
+    [
+     "Opus 4.7"
+    ]
+   ],
+   "confidence": "high"
+  }
+ ]
+}

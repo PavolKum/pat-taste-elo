@@ -1,0 +1,43 @@
+{
+  "video_id": "zx50yr1weXk",
+  "title": "GPT-6.2 Astra Is FINALLY Here (No-Hype FULL Review & Testing)",
+  "contestants": ["Fable 5.2", "GPT-6.2 Astra", "Opus 5.5", "GPT-6 Astra"],
+  "setup": "Same prompt given to each model in its own CLI (Claude Code and Codex), all at high effort; blind column reveal after ranking. Builds used Blender headless, image gen and ElevenLabs.",
+  "builds": [
+    {
+      "name": "Zero University website clone",
+      "task": "Pixel-perfect clone of a fully 3D animated scroll website (hands, glass, money, portal, isometric world).",
+      "judged_on": "Fidelity to the reference site scene by scene, realism of the 3D hands, glass, transitions and text animation.",
+      "ranking": [["Fable 5.2"], ["GPT-6.2 Astra"], ["GPT-6 Astra"], ["Opus 5.5"]],
+      "scores": {},
+      "evidence": "\"Column C was definitely the best. Column D number two.\" ... \"Fable 52 clearly better than that. It did the hands better.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: GPT-6 Astra $152 / 207 min; Opus 5.5 $180 / 388 min; GPT-6.2 Astra $26.95 / 51 min; Fable 5.2 $392 / 265 min."
+    },
+    {
+      "name": "Backyard baseball game",
+      "task": "Build a playable browser backyard-baseball-style game with team pick, pitching, batting, innings, scoreboard, voices and sounds.",
+      "judged_on": "Whether it is a real playable game, graphics, fun, following the instructions.",
+      "ranking": [["Fable 5.2"], ["Opus 5.5"], ["GPT-6 Astra"], ["GPT-6.2 Astra"]],
+      "scores": {},
+      "evidence": "\"I'd say Porch Light League was the best. This one was number two.\" ... \"Did not follow the directions.\" (reveal: 6.2 Astra last, Fable top)",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "GPT-6.2 Astra did not make a game (generated images on a web page); he calls it a possible anomaly and gives it the benefit of the doubt. GPT-6 Astra made a game with bad graphics and TTS. Cost/time: GPT-6.2 Astra $5 / 32 min; GPT-6 Astra $5.81 / 24 min; Opus 5.5 $25 / 120 min; Fable 5.2 $28 / 91 min."
+    },
+    {
+      "name": "Mid-century modern walkable 3D house",
+      "task": "Build a AAA-quality walkable first-person 3D 1958 desert modern house in the browser using Blender-generated assets.",
+      "judged_on": "Detail and realism of furniture, rooms, textures, lighting, pool, reflections, creativity.",
+      "ranking": [["Fable 5.2"], ["Opus 5.5"], ["GPT-6.2 Astra"], ["GPT-6 Astra"]],
+      "scores": {},
+      "evidence": "\"I think this one might be my favorite. This one's the second. Very close. This one third.\" ... \"Fable 52. Okay. One out in 3D.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Fable first and Opus second inferred from his favorite/second order and the reveal (Fable clearly top, Opus close behind). GPT-6 Astra was last (column D). Cost/time: GPT-6 Astra $140 / 230 min; GPT-6.2 Astra $25 / 95 min; Opus 5.5 $166 / 471 min; Fable 5.2 $660 / 590 min."
+    }
+  ],
+  "overall_verdict": "GPT-6.2 Astra is likely not as good as Fable 5.2 in his three tests but is far faster and cheaper (15 to 25 times); a clear step up from GPT-6 Astra in 3D, roughly Opus 5.5 level in intelligence.",
+  "problems": "Rankings come from a blind column reveal; the mapping of columns to models in the house build is partly inferred (Opus and Fable both being the Ocotillo House columns B and C)."
+}

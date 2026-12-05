@@ -1,0 +1,21 @@
+{
+  "video_id": "B9fFEucPNnA",
+  "title": "Claude Fable 5: No Hype Full Breakdown & Testing",
+  "contestants": ["Fable 5", "Opus 4.8"],
+  "setup": "Cursor with /model Fable; subscription (Max) plan; one-shot plan-mode runs. Only Fable 5 was run in the live build.",
+  "builds": [
+    {
+      "name": "Presentation design",
+      "task": "Interactive presentation about the Fable 5 announcement (one-shot).",
+      "judged_on": "presentation visual design",
+      "ranking": [["Fable 5"], ["Opus 4.8"]],
+      "scores": {},
+      "evidence": "It did much better than Opus 4 8 just in terms of presentation design.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Passing remark, no side-by-side shown; Opus 4.8 output not displayed."
+    }
+  ],
+  "overall_verdict": "Fable 5 is very capable (roughly twice as good as Opus 4.8 on hard coding per benchmarks, about twice the price) but overkill for day-to-day; a head-to-head with Opus 4.8 is promised in a follow-up video.",
+  "problems": "Only one passing two-model comparison; the main RollerCoaster Tycoon build tested Fable 5 alone (about 45 min, ~13% of Max usage, ~$19)."
+}

@@ -1,0 +1,46 @@
+{
+  "video_id": "x48xbDO6fKo",
+  "title": "Grok 4.7: No-Hype Full Review & Testing",
+  "contestants": ["Grok 4.7", "Fable 5.1", "GPT-6 Astra"],
+  "setup": "Three builds, each model given one single-pass prompt, blind column reveal. Cost, time and tokens clocked per model. Prompts for awards clone use his clone-app-pro skill.",
+  "builds": [
+    {
+      "name": "Awwwards site clone",
+      "task": "Pick an award-winning site from Awwwards and rebuild it pixel for pixel, using a clone-app skill with QA steps.",
+      "judged_on": "taste, fidelity to the reference site, following the skill and QA process",
+      "ranking": [["GPT-6 Astra"], ["Fable 5.1"], ["Grok 4.7"]],
+      "scores": {},
+      "evidence": "\"Astra, no surprise... Astra absolutely nailed it.\" / \"Grock was clearly the worst selection.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Fable 5.1 about $123, 4000 s; Astra about $97; Grok about $7, 300 s. Fable very similar to reference but lacked animations. Blind column pick: his favourite was column C (Astra), then A (Fable), B (Grok). Second place for Fable inferred from his 'one, three, two' reveal order.",
+      "ranking_note": ""
+    },
+    {
+      "name": "3D mechanical keyboard product page",
+      "task": "Build a scroll-driven real-time 3D product page for a high-end mechanical keyboard that assembles, explodes, annotates and responds to typing.",
+      "judged_on": "3D quality, integration with scrolling, annotations, polish",
+      "ranking": [["Fable 5.1"], ["GPT-6 Astra"], ["Grok 4.7"]],
+      "scores": {},
+      "evidence": "\"Fable 5.1 and then Grock worse.\" / \"Astra... not nearly as good, but pretty close to Fable.\" / \"Grock clearly the loser there.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "He guessed the model identities while watching and briefly mixed up Fable and Astra. Mapping inferred: column B best (Fable), A good (Astra), C basic 3D (Grok). Cost: Fable about $58, 869 s; Grok about $5 but much longer; Astra about $5.",
+      "ranking_note": ""
+    },
+    {
+      "name": "Mario Kart Rainbow Road clone",
+      "task": "Clone Mario Kart as a playable browser game on Rainbow Road, with physics and racing.",
+      "judged_on": "whether it plays, controls, game feel",
+      "ranking": [["Fable 5.1"], ["GPT-6 Astra"], ["Grok 4.7"]],
+      "scores": {},
+      "evidence": "\"This has got to be Grock... Not great.\" / \"This is like unplayable.\"",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Column A played well (Fable by elimination), column B had inverted left/right controls (he guessed Astra, as in a previous run), column C unplayable (Grok). Cost: Fable about $52, 3000 s; Astra about $11, 2000 s; Grok about $16, longest effort.",
+      "ranking_note": ""
+    }
+  ],
+  "overall_verdict": "Grok 4.7 was clearly the weakest of the three on all builds despite being about five times cheaper; Fable 5.1 and GPT-6 Astra were well ahead, with Astra winning the site clone.",
+  "problems": "Model identities were revealed by guessing on the keyboard and Mario Kart builds, so those two rankings are less certain; the Fable versus Astra order on them is inferred."
+}

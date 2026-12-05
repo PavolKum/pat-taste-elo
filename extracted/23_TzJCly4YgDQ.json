@@ -1,0 +1,43 @@
+{
+  "video_id": "TzJCly4YgDQ",
+  "title": "I Made Opus 4.8 and Fable 5 Build the Same App (RAW RESULTS)",
+  "contestants": ["Fable 5", "Opus 4.8"],
+  "setup": "Both models run side by side in Cursor with identical prompts, single one-shot output, no revisions, deployed live. Usage tracker estimates usage-based cost; Max 20x subscription.",
+  "builds": [
+    {
+      "name": "Slow Burn e-commerce store",
+      "task": "Build a complete Shopify-quality e-commerce store for a fictional small-batch candle brand with 30 distinct products and generated images.",
+      "judged_on": "landing page design, product images, filters/categories, navbar, readability, overall e-commerce feel",
+      "ranking": [["Fable 5"], ["Opus 4.8"]],
+      "scores": {},
+      "evidence": "So, I think we have a clear winner. ... I think Fable 5 is the clear winner.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Opus 4.8 about $21.41 equivalent, 198k output tokens, ~50 min; Fable 5 about $36.84, 188k output tokens, ~35 min."
+    },
+    {
+      "name": "3D art history museum",
+      "task": "Build an interactive 3D museum of art history with a zoomable canvas timeline, artist placards and 3D galleries using Wikimedia data and a Neon database.",
+      "judged_on": "timeline quality, working interaction, 3D gallery realism, data extraction",
+      "ranking": [["Fable 5"], ["Opus 4.8"]],
+      "scores": {},
+      "evidence": "definitely have to give this to Fable 5 considering Opus 48 I couldn't actually click into the gallery to actually see the gallery.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Opus 4.8 timeline was decent but click-through to galleries was broken. Opus ~437k output tokens, ~$46, ~43+ min; Fable 5 ~280k output tokens, ~$64, ~30 min."
+    },
+    {
+      "name": "Age of Empires clone",
+      "task": "Build a fully playable Age of Empires style real-time strategy game in 3D in the browser with realistic look.",
+      "judged_on": "graphics, whether it works and is playable",
+      "ranking": [["Fable 5"], ["Opus 4.8"]],
+      "scores": {},
+      "evidence": "Opus did not complete the task. ... it just absolutely crushed it.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Opus 4.8 build was broken (blob graphics, no movement or zoom, could not build). Times: Opus 33 min, Fable 5 30 min."
+    }
+  ],
+  "overall_verdict": "Fable 5 wins all three builds clearly; Opus 4.8 was far behind, with a broken gallery and a non-working game.",
+  "problems": ""
+}

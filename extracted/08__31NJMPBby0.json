@@ -1,0 +1,43 @@
+{
+  "video_id": "_31NJMPBby0",
+  "title": "Sonnet 5.5: No-Hype Full Review & Testing",
+  "contestants": ["Sonnet 5.5", "Opus 5.5", "Fable 5.1", "GPT-6 Astra", "Sonnet 5"],
+  "setup": "Five models run in parallel as /goal loops in separate terminal windows at high effort, with skills, Blender headless and GPT image gen 2.5 available; outputs judged blind (columns A-E) then revealed.",
+  "builds": [
+    {
+      "name": "Sonnet 5.5 launch video",
+      "task": "Make a beautiful launch video for Sonnet 5.5 in code, using a launch-video-clone skill, image gen and ElevenLabs soundtrack.",
+      "judged_on": "visual design, theme, animation quality, music and sound effects",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["Sonnet 5.5"], ["GPT-6 Astra"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"you can see Sonic 55 coming in third, beating out Astra by quite a large margin\" (reveal: 5 Sonnet 5, 4 Astra, 3 Sonnet 5.5, then Fable 5.1, Opus 5.5 first)",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: Astra $12 26min; Sonnet 5 $5 27min; Sonnet 5.5 $12.41 73min; Fable 5.1 $50 117min; Opus 5.5 $29 116min. Opus 5.5 (column A, bird theme) was the standout."
+    },
+    {
+      "name": "Butter.video pixel clone with 3D",
+      "task": "Rebuild butter.video pixel for pixel, including 3D, making every asset with Blender and image gen, following a methodology skill.",
+      "judged_on": "fidelity to the reference site, 3D quality, icons, animations, UI sections",
+      "ranking": [["Opus 5.5"], ["GPT-6 Astra"], ["Sonnet 5.5"], ["Fable 5.1"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"number three is Sonic 55 beating out Fable 511. And the number two, Astra. And the number one, Opus.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Opus and Astra a toss-up for 1-2; he thought Sonnet 5.5 did best on the rest of the site but weak 3D. Cost/time: Astra $29 45min; Fable 5.1 $43 84min; Sonnet 5 $18 42min; Sonnet 5.5 $57 3h26; Opus 5.5 $33 63min."
+    },
+    {
+      "name": "Backrooms horror game",
+      "task": "Build a realistic first-person backrooms horror game in the browser with Blender-modelled pieces, procedural layout, physics and sound.",
+      "judged_on": "realism, atmosphere and disorientation, texture, playability, sound",
+      "ranking": [["Fable 5.1"], ["Sonnet 5.5"], ["Opus 5.5"], ["GPT-6 Astra"], ["Sonnet 5"]],
+      "scores": {},
+      "evidence": "\"Sonic 55 came in number two. And then Fable 51... Fable definitely did the best job in that kind of disorienting feel.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: Astra $7.28 28min; Fable 5.1 $36 151min; Sonnet 5 $17 51min; Opus 5.5 $20 91min; Sonnet 5.5 $15 114min. He called it not the greatest test as outputs looked similar."
+    }
+  ],
+  "overall_verdict": "Sonnet 5.5 is a big step up from Sonnet 5 and close to Opus 5.5 on coding; good daily driver but costs can balloon at high effort (3.5h, $57 on the site clone). He will use Opus 5.5 for everything else and sees no reason to use Fable 5.1.",
+  "problems": "Astra version not specified (recorded as GPT-6 Astra). Auto-captions garble names."
+}

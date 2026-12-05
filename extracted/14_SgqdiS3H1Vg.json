@@ -1,0 +1,46 @@
+{
+  "video_id": "SgqdiS3H1Vg",
+  "title": "Fable 5.1: No-Hype Full Review & Testing",
+  "contestants": ["Fable 5.1", "Fable 5", "Opus 5"],
+  "setup": "Agent fan-out across three models, 5 builds each (15 total), run in separate terminal windows; blind ranking of anonymised outputs, then reveal. Image generation (GPT image gen) given for web design and brand tasks.",
+  "builds": [
+    {
+      "name": "3D experience",
+      "task": "Build a real-time 3D experience showing the ceiling of the model's 3D and simulation capability, no space scenes.",
+      "judged_on": "interactivity, realism, creativity of the scene",
+      "ranking": [["Fable 5.1"], ["Fable 5"], ["Opus 5"]],
+      "scores": {},
+      "evidence": "I think I'd like this one the best just because you're actually doing something, and then this one number two... Number one... Fable 5.1. Number three, Opus 5.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Reveal was spoken in jumbled order; Fable 5 placed second by elimination. He said all three were very close. Cost: Fable 5.1 $39, Fable 5 $126 across builds shown at that point; Opus 5 cheaper and quicker than Fable 5 per his remark.",
+      "name_uncertain_reason": ""
+    },
+    {
+      "name": "Browser game",
+      "task": "Build a playable browser game showing the ceiling of game development capability, avoiding obvious genres and neon.",
+      "judged_on": "creativity, graphics, how much of a game it is",
+      "ranking": [["Fable 5"], ["Fable 5.1"], ["Opus 5"]],
+      "scores": {},
+      "evidence": "So, number one, Fable 5. I mean, okay. 5.1, yep. 5.1, all right, then Opus 5.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Cost: Fable 5 $57, Fable 5.1 $47, Opus 5 $75 (Opus took many more turns). He saw no noticeable jump with 5.1.",
+      "name_uncertain_reason": ""
+    },
+    {
+      "name": "Brand revival (J. Crew deck)",
+      "task": "Deliver a full J. Crew brand revitalization as a single self-contained HTML presentation with strategy, logo, palette, typography and generated collection images.",
+      "judged_on": "knowledge work quality, logo, deck design, image generation",
+      "ranking": [["Opus 5"], ["Fable 5"], ["Fable 5.1"]],
+      "scores": {},
+      "evidence": "I'd probably say this is number one, just cuz I hated this logo... Opus 5, I mean, come on. Fable 5.1 is last, and then second is Fable 5.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost: Opus 5 $20 (cheapest), Fable 5.1 $32, Fable 5 $46. He said all three did well on image prompting.",
+      "name_uncertain_reason": ""
+    }
+  ],
+  "overall_verdict": "Fable 5.1 did not win a single one of the tests and showed no clear jump over Fable 5 or Opus 5 in day-to-day building, though it was noticeably cheaper than Fable 5.",
+  "problems": "Web design and motion graphics builds had no clear stated order or unclear model reveal (web design: he guessed which model was which and said 5.1 seemed worse, motion graphics: only a favourite and a muddled reveal), so they were left out. Model reveal lines for 3D and game were spoken in jumbled order."
+}

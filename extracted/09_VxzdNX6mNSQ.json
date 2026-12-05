@@ -1,0 +1,43 @@
+{
+  "video_id": "VxzdNX6mNSQ",
+  "title": "I Made Opus 5.5, Fable 5.1 & GPT-6 Build the Same App (RAW RESULTS)",
+  "contestants": ["Opus 5.5", "Fable 5.1", "GPT-6 Astra"],
+  "setup": "Each model in its own harness, all on high effort, one prompt (prompt.MD), no revisions, deployed live to Vercel. Creator on 20x subscriptions for both Claude and ChatGPT; API-equivalent costs were self-reported by the models from session logs.",
+  "builds": [
+    {
+      "name": "Moby Dick risograph storybook",
+      "task": "Build an animated storybook of Moby Dick scenes in a risograph style, entirely in code with no image generation, with chapter quote popups.",
+      "judged_on": "visual detail of scenes and characters, animation, chapter-card feature working",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"]],
+      "scores": {},
+      "evidence": "Okay, Opus clearly won that one. ... Opus, wow. Just without a doubt winner there.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Fable over Astra from remarks: walking and characters better, chapters shown, 'my favorite so far' before Opus; Astra did not show chapter quotes. Time: Opus ~1h20, Fable ~1h, Astra 26 min. Self-reported API cost: Fable $42, Astra ~$6.20 (garbled, '620'), Opus $25."
+    },
+    {
+      "name": "Opus 5.5 launch video and press-release site",
+      "task": "Generate stills, stitch a video with code-made sound design, and clone the Opus 5.5 press release website embedding the video.",
+      "judged_on": "closeness to the reference site, scroll reveals, video quality, sound design",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"]],
+      "scores": {},
+      "evidence": "Opus clearly beat out Fable and Astra. ... I would say Fable did a little bit better of a job [than Astra on the website].",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Fable vs Astra is a weak call: Fable site better, but Fable video 'kind of sucked' and Astra's video was also bad; sound design bad on all three, worst complaints on Fable. Times: Fable and Astra ~26 min, Opus ~40 min. Self-reported API cost: Fable $16, Opus $11, Astra $7.96."
+    },
+    {
+      "name": "Tony Hawk's Pro Skater clone",
+      "task": "Build a 3D Tony Hawk's Pro Skater clone: Blender-generated skater and warehouse level exported to a Three.js game.",
+      "judged_on": "graphics realism, character quality, gameplay feel, physics, tricks and grinding",
+      "ranking": [["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"]],
+      "scores": {},
+      "evidence": "Opus just yet again better than the other two models. ... I think Fable did a better job [than Astra].",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Astra finished in ~48 min and was fun and smooth but weaker graphics and character; Fable ~56 min with odd hands; Opus ~2 h. Self-reported API cost: Fable $32, Astra $44, Opus $58."
+    }
+  ],
+  "overall_verdict": "Opus 5.5 was the clear winner across all three builds, with Fable 5.1 generally ahead of GPT-6 Astra; he still prefers Astra for day-to-day methodical work like refactors.",
+  "problems": "The model is called 'Astra' and 'GBT6 Astra'; recorded as GPT-6 Astra per the title ('GPT-6'). Fable vs Astra order is inferred from scattered remarks in the launch-video build."
+}

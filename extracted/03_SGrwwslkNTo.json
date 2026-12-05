@@ -1,0 +1,43 @@
+{
+  "video_id": "SGrwwslkNTo",
+  "title": "Fable 5.2: NO-HYPE Full Review (& Testing)",
+  "contestants": ["Fable 5.2", "Opus 5.5", "Fable 5.1", "GPT-6 Astra", "Gemini 4 Argon"],
+  "setup": "Three big one-prompt agentic builds, blind columns A-E revealed after ranking; models given skills, Blender, GPT image gen and a /goal-style prompt; costs quoted as API-equivalent. Anthropic's extra-high effort noted only for vendor benchmarks.",
+  "builds": [
+    {
+      "name": "Central Park history film + interactive 3D park",
+      "task": "Make a short architect-drawing style history film of Central Park plus an interactive browser 3D Central Park with clickable places and engaging stories.",
+      "judged_on": "3D accuracy and look, storytelling quality, film quality, UI busyness, following the prompt",
+      "ranking": [["Fable 5.2"], ["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"], ["Gemini 4 Argon"]],
+      "scores": {},
+      "evidence": "\"Column D, of course, clearly the worst. Column C, number one.\" Reveal: \"number five. Gemini Argon... number four... Astra... Fable five one... Opus... Fable five two.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: Astra $34/65 min; Argon $13/94 min; Fable 5.2 $273/196 min; Fable 5.1 $88/93 min; Opus 5.5 $82/166 min. Launch films were judged off camera."
+    },
+    {
+      "name": "Shopify Winter 2026 Renaissance edition clone",
+      "task": "Clone Shopify's Renaissance Edition landing page pixel for pixel using a clone skill, Blender and GPT image gen.",
+      "judged_on": "fidelity to the reference, animations and interactions, 3D work, image quality, laziness/broken sections",
+      "ranking": [["Fable 5.2"], ["Opus 5.5"], ["GPT-6 Astra"], ["Fable 5.1"], ["Gemini 4 Argon"]],
+      "scores": {},
+      "evidence": "\"number five... Argon... number four... Fable 51... number three, Astra... Opus 55 Fable 52 showdown... Fable 52. Yep, took the cake.\"",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: Astra $449/838 min; Argon $8.53/64 min (gave up, site broken); Fable 5.2 $382/240 min; Fable 5.1 $66/71 min; Opus 5.5 $46/91 min. Fable 5.2 matched hover/scroll animations best."
+    },
+    {
+      "name": "Tesla Flying Roadster in Blender + drive mode",
+      "task": "Recreate the Tesla flying Roadster from scratch in headless Blender, show it in a photoreal browser 3D viewer, with a drive mode test pad and ramp.",
+      "judged_on": "3D accuracy and realism, driving physics and controls, whether features work",
+      "ranking": [["Fable 5.2"], ["Opus 5.5"], ["Fable 5.1"], ["GPT-6 Astra"], ["Gemini 4 Argon"]],
+      "scores": {},
+      "evidence": "\"I think that's number one... I'm going to say two, but a close second to number one here.\" Reveal: Argon last, Astra four, Fable 5.1 three, Opus, then Fable 5.2 first.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Cost/time: Astra ~$1000/2000 min; Argon $75/365 min (pairing of figures slightly unclear); Fable 5.2 $342/317 min; Fable 5.1 $130/202 min; Opus 5.5 $122/261 min. Opus (column A) had the best driving and was a close second."
+    }
+  ],
+  "overall_verdict": "Fable 5.2 won all three blind tests ahead of Opus 5.5, with Fable 5.1, Astra and Argon behind; he says it is a better model but not a sizable jump over Opus 5.5, and Argon was bench-maxed and worst.",
+  "problems": "Auto-captions; model names mostly clear (Fable 5.2 as 'Fable 52', Astra as GPT-6 Astra assumed from intro). Budget figures for Argon in the third build are muddled."
+}

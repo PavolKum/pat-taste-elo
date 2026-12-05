@@ -1,0 +1,43 @@
+{
+  "video_id": "fbm5LevEJyI",
+  "title": "I Made Grok Bot, Dots & Muse Do the Same 3 Jobs (RAW RESULTS)",
+  "contestants": ["Grok Bot", "Dots", "Muse"],
+  "setup": "Three always-on agent products (Grok Bot on Grok 4.7, ChatGPT Dots on GPT-6 Astra, Meta Muse on Muse 1.3) each given identical prompts. Grok Bot on $20 plan plus extra on-demand spend, Dots on $100 plan, Muse on free plan. These rank agent products, not raw models.",
+  "builds": [
+    {
+      "name": "Montreal trip booking",
+      "task": "Plan a three-night Montreal trip for two from New York, find non-stop flights and an Airbnb, take both to checkout and stop.",
+      "judged_on": "speed, getting past bot blocks, price of flight and Airbnb found",
+      "ranking": [["Grok Bot"], ["Muse"], ["Dots"]],
+      "scores": {},
+      "evidence": "Grok Bot was the fastest. It was able to get around some of these blockers, and it saved me quite a bit of money. So, all right, Grok Bot wins that round.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Grok total flight $709 vs Muse $801 via Expedia; Airbnb Grok $497 vs Muse $633. Dots called 'definitely the slowest' and was still working when he stopped; Muse over Dots is inferred. Grok got past FlightHub bot check that blocked Muse and Dots."
+    },
+    {
+      "name": "YouTube production pipeline",
+      "task": "Research the topic on X and YouTube, read comments, use his YouTube skills, then write five titles, a hook, an outline and a thumbnail for this video.",
+      "judged_on": "research depth, title/hook/outline quality, thumbnail, use of his existing skills",
+      "ranking": [["Grok Bot"], ["Muse", "Dots"]],
+      "scores": {},
+      "evidence": "So, Grok Bot again freaking wins that test.",
+      "confidence": "medium",
+      "name_uncertain": false,
+      "notes": "Muse and Dots both criticised: Muse titles 'not great', odd outline, bad thumbnail text; Dots hook 'trash', outline confusing, thumbnail wrong aspect ratio, 'sub-par work', though he said Dots' first title was 'a better title than Muse'. He never separates Muse from Dots overall, so tied. Grok thumbnail was only a mockup."
+    },
+    {
+      "name": "Clinker Coffee store operations",
+      "task": "Run a fake e-commerce coffee company for a few hours: answer about 70 customer emails, handle refunds and a supplier stock-out, update HubSpot and Asana, improve the website.",
+      "judged_on": "task-by-task grades from Opus 5.5 across eight tests, which he reviewed and endorsed",
+      "ranking": [["Grok Bot"], ["Dots"], ["Muse"]],
+      "scores": {"Grok Bot": "A-", "Dots": "B", "Muse": "D"},
+      "evidence": "Dots a B, Grok an A minus, Muse a D.",
+      "confidence": "high",
+      "name_uncertain": false,
+      "notes": "Grades were given by Opus 5.5, not himself; he said he did not review the detail but agreed in the commentary. Dots was better than Grok at pausing the product on the website; Grok replied to 58 emails, Dots about 42, Muse none."
+    }
+  ],
+  "overall_verdict": "Grok Bot clearly first for work ('I don't even think it's close'), Muse best as a free personal assistant, Dots last ('not quite there yet', 'falls flat').",
+  "problems": "Auto-captions with some mis-heard names (Grokbot, 'Astro', 'Asher' for Astra, 'Clunker'). Contestants are agent products, not models. Montreal Muse-vs-Dots order and YouTube Muse-vs-Dots order are weakly supported."
+}
