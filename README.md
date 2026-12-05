@@ -33,79 +33,28 @@ An Elo-style rating of AI models, pooled from Pat Simmons's side-by-side builds 
 
 <!-- headline:end -->
 
-## How to read it
+## How it works
 
-- A 400-point gap means the higher model is expected to be ranked above the lower one about ten times in eleven.
-  The listed models average 1500; only differences mean anything.
-- **Places are the best guess.** Where two models' 90% ranges contain each other's rating, the data cannot really
-  order them; only bold places are clear of their neighbours.
-- **A few builds is very little.** Several models appear in one video only, so their ranges are wide and one new
-  video can move them a lot.
-- **One person's taste on one kind of task:** mostly visual, one-shot builds judged by eye. It says nothing about
-  cost, speed, long agentic work or correctness on tasks he does not run.
-- **Read by a model from auto-captions.** A language model read each video's auto-generated transcript and
-  recorded his order; captions often mis-hear model names. Hand check so far: see Limits.
-- **Older models met older opponents.** A model is compared only with the models it shared a build with.
+- Pat gives several models the same build task and ranks the results side by side, often blind. Each ranking is
+  split into head-to-head pairs.
+- One rating per model is fitted to all the pairs (Bradley-Terry, the model behind Elo). A 400-point gap means
+  the higher model is expected to come out ahead about ten times in eleven.
+- It is one person's taste on mostly visual, one-shot builds. It says nothing about cost, speed or long agentic
+  work, and a model with three or four builds can move a lot with one new video.
 
-## What counts as current
+## What stands out
 
-Builds from videos published on or after the Fable 5.1 review (2 Sep 2026). Listed: every model whose first build
-in the data falls in that window and that is linked to the other models through shared builds. Older models in
-the window (Fable 5, Opus 5, GPT-5.6 Sol, Sonnet 5) still count as opponents but are not listed. Models that only
-ever met each other (the Grok Bot, Dots and Muse agent comparison) cannot be put on the same scale and are not
-listed in either table. The rule is `CURRENT_SINCE_VIDEO` and `current_cut()` in [math/fit.py](math/fit.py).
+- **Two models are clear of the field.** Fable 5.2 came out ahead in 43 of its 48 pairings and Opus 5.5 in 88 of
+  112. Below them the ranges overlap almost everywhere.
+- **Newer is not always higher.** GPT-6.2 Astra sits below GPT-6 Astra, and Gemini 4 Neon enters above every
+  other non-Anthropic model on its first four builds. Both are within the noise so far.
 
-## Method, short
+## More
 
-Each ranked build becomes pairs (a ranking of K models gives K(K-1)/2 pairs, each weighted 1/(K-1); a shared
-place is a draw). Medium-confidence builds count 0.75, low 0.5. A Bradley-Terry model (the model behind Elo) is
-fitted with one prior drawn game per model, reported on the Elo scale. Ranges: 5th to 95th percentile over 2,000
-bootstrap resamples of the builds. Written out with worked examples: [math/METHOD.md](math/METHOD.md).
-
-## Limits
-
-- Checked by hand: 10 of the 120 builds recorded up to the GPT-6.2 Astra review, drawn at random (seed 261205),
-  were compared with the transcript passage; all 10 orders held. Nothing else has been checked by hand.
-- Where he reads out a vendor's benchmark chart instead of judging himself, it is left out.
-- In sponsored or tool-focused videos the image and video generation may come from the same outside model for
-  every contestant; those builds judge direction and concept. [data/video-notes.csv](data/video-notes.csv) says
-  so where it applies.
-- Not every build is visual: a few judge writing or office work.
-- Corrections are welcome: every build has the evidence quote it was based on in
-  [data/builds.csv](data/builds.csv).
-
-## Rerun
-
-Python 3.10 or later, standard library only.
-
-```
-python math/fit.py          # rewrites data/ratings-*.csv and the list at the top of this file
-python math/test_fit.py     # checks the method, the worked examples and the data
-```
-
-The seed is fixed, so the tables come out the same each time.
-
-To add a video: list the channel's uploads (`python -m yt_dlp --flat-playlist --print "%(id)s %(title)s"
-<channel videos URL>`), fetch the transcript (`python -m pip install youtube-transcript-api`, then
-`python pipeline/fetch.py <video_id>`), extract the rankings with
-[pipeline/extract-rankings.md](pipeline/extract-rankings.md) into a JSON file, add it with
-`python pipeline/import_extracted.py <file.json> --published YYYY-MM-DD`, and run the fit.
-
-## Files
-
-| Path | What |
-|---|---|
-| `data/videos.csv` | The videos, newest first: order, id, date, title, link, builds recorded |
-| `data/builds.csv` | One row per build: task, what he judged, confidence, evidence quote, notes |
-| `data/rankings.csv` | One row per model per build: tier (1 = best) and whether the tier is shared |
-| `data/video-notes.csv` | Per video: how the runs were made, his overall verdict, reading problems |
-| `data/ratings-*.csv` | The output tables |
-| `math/` | The method, the fit and its tests |
-| `pipeline/` | Transcript fetch, extraction instructions, import into `data/` |
-
-Transcripts are not in this repository; `pipeline/fetch.py` downloads them again from the video ids.
+[Method with worked examples](math/METHOD.md) · [Data and its limits](data/README.md) ·
+[Rerun it or add a video](pipeline/README.md)
 
 ## Credit
 
-The judgments are Pat Simmons's, from his videos. The pooling, the fit and any mistakes in reading the videos
-are this repository's. A fan project, not affiliated with him or with any model vendor.
+The judgments are Pat Simmons's, from his YouTube videos. The pooling, the fit and any mistakes in reading the
+videos are this repository's. A fan project, not affiliated with him or with any model vendor.
