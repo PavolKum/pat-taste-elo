@@ -4,35 +4,41 @@ An Elo-style rating of AI models, pooled from Pat Simmons's side-by-side builds 
 
 <!-- headline:start (written by math/fit.py) -->
 
-- **1** Fable 5.2: 2009 (90% range 1894 to 2162), 18 builds
-- **2** Opus 5.5: 1847 (90% range 1764 to 1944), 40 builds
-- **3-4 (tie)** Gemini 4 Neon: 1751 (90% range 1529 to 1936), 4 builds
-- **3-4 (tie)** Sonnet 5.5: 1655 (90% range 1499 to 1797), 9 builds
-- **5-7 (tie)** Fable 5.1: 1589 (90% range 1505 to 1666), 37 builds
-- **5-7 (tie)** GPT-6 Astra: 1563 (90% range 1491 to 1621), 40 builds
-- **5-7 (tie)** GPT-6.2 Astra: 1508 (90% range 1294 to 1678), 6 builds
-- **8-10 (tie)** Gemini 4 Carbon: 1472 (90% range 1314 to 1600), 6 builds
-- **8-10 (tie)** DeepSeek V4.1 Flash: 1424 (90% range 1341 to 1516), 3 builds
-- **8-10 (tie)** GPT-6.2 Sol: 1391 (90% range 1261 to 1524), 4 builds
-- **11-14 (tie)** Grok 4.7: 1227 (90% range 1126 to 1347), 3 builds
-- **11-14 (tie)** Kimi K3.1: 1206 (90% range 1099 to 1341), 3 builds
-- **11-14 (tie)** Muse Wonder: 1206 (90% range 1113 to 1343), 4 builds
-- **11-14 (tie)** Gemini 4 Argon: 1150 (90% range 1057 to 1257), 7 builds
+**[Latest release](https://github.com/PavolKum/pat-taste-elo/releases/latest)** · data to 2026-12-01 · 59 builds, 17 videos
 
-Current models: 17 videos, 59 builds, from the Fable 5.1 review to the newest video. All generations: 29 videos, 133 builds, 26 models.
-Newest video included: [I Made Fable 5.2, Opus 5.5 & Sonnet 5.5 Launch the Same Product (RAW RESULTS)](https://www.youtube.com/watch?v=k4BYMjsMGHk), published 2026-12-01.
+<img src="data/ratings-current.svg" alt="Rating and 90% range per model" width="820">
+
+<details><summary>As a table</summary>
+
+| # | Model | Rating |
+|:---:|---|---:|
+| 1 | **Fable 5.2** | **2009** |
+| 2 | **Opus 5.5** | **1847** |
+| 3 | Gemini 4 Neon | 1751 |
+| 4 | Sonnet 5.5 | 1655 |
+| 5 | Fable 5.1 | 1589 |
+| 6 | GPT-6 Astra | 1563 |
+| 7 | GPT-6.2 Astra | 1508 |
+| 8 | Gemini 4 Carbon | 1472 |
+| 9 | DeepSeek V4.1 Flash | 1424 |
+| 10 | GPT-6.2 Sol | 1391 |
+| 11 | Grok 4.7 | 1227 |
+| 12 | Kimi K3.1 | 1206 |
+| 13 | Muse Wonder | 1206 |
+| 14 | Gemini 4 Argon | 1150 |
+
+</details>
+
+<sub>The order is the best guess. Bars in the chart are 90% ranges: where two bars overlap, one more video could flip the order; those in gold are clear of their neighbours. [Full table](data/ratings-current.csv) · [All generations](data/ratings-all-generations.csv), 26 models back to GPT-5.5</sub>
 
 <!-- headline:end -->
-
-Full tables: [current models](data/ratings-current.csv), [all generations](data/ratings-all-generations.csv)
-(every model back to GPT-5.5 and Opus 4.7, on its own scale, so its numbers differ from the list above).
 
 ## How to read it
 
 - A 400-point gap means the higher model is expected to be ranked above the lower one about ten times in eleven.
   The listed models average 1500; only differences mean anything.
-- **Tied places** (for example 3-6) are models whose 90% ranges each contain the other's rating: the data cannot
-  order them.
+- **Places are the best guess.** Where two models' 90% ranges contain each other's rating, the data cannot really
+  order them; only bold places are clear of their neighbours.
 - **A few builds is very little.** Several models appear in one video only, so their ranges are wide and one new
   video can move them a lot.
 - **One person's taste on one kind of task:** mostly visual, one-shot builds judged by eye. It says nothing about

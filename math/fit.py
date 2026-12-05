@@ -1,6 +1,6 @@
 """Fit one rating per model from the ranked side-by-side builds in data/, and write every table.
 
-    python math/fit.py           # regenerates data/ratings-*.csv and the headline list in README.md
+    python math/fit.py           # regenerates data/ratings-*.csv, the chart and the headline in README.md
     python math/fit.py --check   # exit 1 if any of those files would change (nothing is written)
 
 The method is written out step by step in math/METHOD.md. Standard library only.
@@ -36,6 +36,7 @@ CURRENT_SINCE_VIDEO = "SgqdiS3H1Vg"
 
 HEAD_START = "<!-- headline:start (written by math/fit.py) -->"
 HEAD_END = "<!-- headline:end -->"
+REPO_URL = "https://github.com/PavolKum/pat-taste-elo"
 
 
 # ---------------------------------------------------------------- data
@@ -243,21 +244,63 @@ def to_csv(rows):
 
 
 def headline(rows, videos, builds, window, wbuilds, all_rows):
+    """The top of the README: release link, the chart, then one row per model in best-guess order.
+
+    Every model gets its own place (the fitted rating is the best guess). Places that are clear of both neighbours (each rating outside the other's range) are bold.
+    """
     newest = videos[0]
-    lines = [HEAD_START, ""]
-    for g in tie_groups(rows):
-        for r in g:
-            place = r["place"] + (" (tie)" if r["tied"] == "yes" else "")
-            lines.append("- **%s** %s: %d (90%% range %d to %d), %d builds" % (
-                place, r["model"], r["elo"], r["low"], r["high"], r["builds"]))
-    lines += ["", "Current models: %d videos, %d builds, from the Fable 5.1 review to the newest video. "
-              "All generations: %d videos, %d builds, %d models." % (
-                  len({b["video_id"] for b in wbuilds}), len(wbuilds), len({b["video_id"] for b in builds}),
-                  len(builds), len(all_rows)),
-              "Newest video included: [%s](%s), published %s." % (newest["title"], newest["url"],
-                                                                  newest["published"]),
+    lines = [HEAD_START, "",
+             "**[Latest release](%s/releases/latest)** · data to %s · %d builds, %d videos" % (
+                 REPO_URL, newest["published"], len(wbuilds), len({b["video_id"] for b in wbuilds})),
+             "", '<img src="data/ratings-current.svg" alt="Rating and 90% range per model" width="820">',
+             "", "<details><summary>As a table</summary>", "", "| # | Model | Rating |", "|:---:|---|---:|"]
+    def close(a, b):
+        return a["low"] <= b["elo"] <= a["high"] and b["low"] <= a["elo"] <= b["high"]
+
+    marks = [i > 0 and close(rows[i - 1], r) for i, r in enumerate(rows)]
+    for i, r in enumerate(rows):
+        clear = not marks[i] and not (i + 1 < len(rows) and marks[i + 1])
+        bold = "**" if clear else ""
+        lines.append("| %d | %s%s%s | %s%d%s |" % (i + 1, bold, r["model"], bold, bold, r["elo"], bold))
+    lines += ["", "</details>", "", "<sub>The order is the best guess. Bars in the chart are 90%% ranges: where two bars overlap, one more "
+              "video could flip the order; those in gold are clear of their neighbours. "
+              "[Full table](data/ratings-current.csv) · [All generations](data/ratings-all-generations.csv), "
+              "%d models back to GPT-5.5</sub>" % len(all_rows),
               "", HEAD_END]
     return "\n".join(lines)
+
+
+def chart_svg(rows):
+    """Dot and 90% range per model, best at the top. Mid-tone colours so it reads on light and dark pages."""
+    lo = min(r["low"] for r in rows) // 100 * 100
+    hi = -(-max(r["high"] for r in rows) // 100) * 100
+    left, right, top, step, width = 210, 70, 34, 30, 820
+    height = top + step * len(rows) + 14
+
+    def x(v):
+        return left + (v - lo) * (width - left - right) / (hi - lo)
+
+    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" '
+           'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">' % (width, height, width, height)]
+    for v in range(lo, hi + 1, 200):
+        out.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="#8b949e" stroke-opacity="0.25"/>' % (
+            x(v), top - 6, x(v), height - 10))
+        out.append('<text x="%.1f" y="%d" font-size="12" fill="#8b949e" text-anchor="middle">%d</text>' % (
+            x(v), top - 14, v))
+    solo = {r["model"] for g in tie_groups(rows) if len(g) == 1 for r in g}
+    for i, r in enumerate(rows):
+        y = top + step * i + step / 2
+        colour = "#E0A21B" if r["model"] in solo else "#6E8FB5"
+        weight = "700" if r["model"] in solo else "400"
+        out.append('<text x="%d" y="%.1f" font-size="15" font-weight="%s" fill="#8b949e" text-anchor="end">%d&#160;&#160;%s</text>'
+                   % (left - 16, y + 5, weight, i + 1, r["model"]))
+        out.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="3" '
+                   'stroke-opacity="0.45" stroke-linecap="round"/>' % (x(r["low"]), y, x(r["high"]), y, colour))
+        out.append('<circle cx="%.1f" cy="%.1f" r="6.5" fill="%s"/>' % (x(r["elo"]), y, colour))
+        out.append('<text x="%.1f" y="%.1f" font-size="13" font-weight="%s" fill="%s">%d</text>' % (
+            x(r["high"]) + 10, y + 4.5, weight, colour, r["elo"]))
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
 
 
 def build_outputs(verbose=True):
@@ -267,7 +310,8 @@ def build_outputs(verbose=True):
     cur = table(wbuilds, shown)
     allg = table(builds, all_cut(builds))
 
-    outputs = {DATA / "ratings-current.csv": to_csv(cur), DATA / "ratings-all-generations.csv": to_csv(allg)}
+    outputs = {DATA / "ratings-current.csv": to_csv(cur), DATA / "ratings-all-generations.csv": to_csv(allg),
+               DATA / "ratings-current.svg": chart_svg(cur)}
     text = README.read_text(encoding="utf-8")
     a, b = text.index(HEAD_START), text.index(HEAD_END) + len(HEAD_END)
     outputs[README] = text[:a] + headline(cur, videos, builds, window, wbuilds, allg) + text[b:]
