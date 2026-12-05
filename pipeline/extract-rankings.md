@@ -24,10 +24,12 @@ Read-only otherwise: do not edit the transcript, do not run programs, do not bro
 Use these exact names when the transcript clearly means one of them (common mis-hearings in brackets):
 
 - Anthropic: `Fable 5.2`, `Fable 5.1`, `Fable 5`, `Opus 5.5`, `Opus 5`, `Opus 4.8`, `Opus 4.7`, `Sonnet 5.5`,
-  `Sonnet 5`, `Haiku 5.5` (Fable may appear as "fable", "fabel", "table"; Opus as "opus", "opis")
-- OpenAI: `GPT-6.2 Astra`, `GPT-6.2 Sol` ("soul", "sole"), `GPT-6.1 Sol`, `GPT-6.1 Terra` ("tara"), `GPT-6 Astra`
-  ("astro"), `GPT-6 Sol`, `GPT-6 Luna`, `GPT-5.6 Sol`, `GPT-5.5`
-- Google: `Gemini 4 Carbon`, `Gemini 4 Argon` ("argonne", "are gone"), `Gemini 3.8 Flash`, `Gemini 3.5 Pro`
+  `Sonnet 5`, `Haiku 5.5` (Fable may appear as "fable", "fabel", "table"; Opus as "opus", "opis"; versions are
+  often said without the dot: "fable 52", "opus 55", "sonet 55")
+- OpenAI: `GPT-6.2 Astra` ("62 astra", "gbt62 astra"), `GPT-6.2 Sol` ("62 soul", "soul", "sole"), `GPT-6.1 Sol`,
+  `GPT-6.1 Terra` ("tara"), `GPT-6 Astra` ("astro"), `GPT-6 Sol`, `GPT-6 Luna`, `GPT-5.6 Sol`, `GPT-5.5`
+- Google: `Gemini 4 Neon` ("4-neon", "neon"), `Gemini 4 Carbon`, `Gemini 4 Argon` ("argonne", "are gone"),
+  `Gemini 3.8 Flash`, `Gemini 3.5 Pro`
 - Others: `Kimi K3.1`, `Kimi K3` ("kimmy", "kimi k3"), `GLM 5.2`, `Grok 4.7`, `Muse Wonder`, `Grok Bot`, `Dots`,
   `Muse`
 
