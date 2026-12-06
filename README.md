@@ -55,3 +55,7 @@ the data notes, the limits and how to rerun it are in [math/METHOD.md](math/METH
 
 The judgments are Pat Simmons's, from his YouTube videos. The pooling, the fit and any mistakes in reading the
 videos are this repository's. A fan project, not affiliated with him or with any model vendor.
+
+## Licence
+
+[MIT](LICENSE). The judgments themselves are Pat Simmons's; see Credit.
